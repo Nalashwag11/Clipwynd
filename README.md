@@ -28,6 +28,6 @@ Needs Windows 11, 64-bit.
 
 ## Licence
 
-Clipwynd is free software under the [GNU GPL version 3](LICENSE). It records with the engine of [OBS Studio](https://obsproject.com) and uses [FFmpeg](https://ffmpeg.org). All parts and where their source code is: [THIRD-PARTY.md](THIRD-PARTY.md). The source code of each version is in `Clipwynd-source.zip` under [Releases](https://github.com/Nalashwag11/Clipwynd/releases).
+Clipwynd is free software under the [GNU GPL version 3](LICENSE). It records with the engine of [OBS Studio](https://obsproject.com) and uses [FFmpeg](https://ffmpeg.org). All parts and where their source code is: [THIRD-PARTY.md](THIRD-PARTY.md). The source code comes with the app, in its `source` folder.
 
 <sub>Clipwynd is not endorsed by Riot Games and does not reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc. Other names belong to their owners.</sub>
