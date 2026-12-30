@@ -12,9 +12,9 @@ Checked on 24 December 2026 by reading Clipwynd's code and the game companies' p
 - **Listens for its hotkeys.** Windows tells Clipwynd when one is pressed. Some games block that for every other program. So while a game is open and in front, Clipwynd also asks Windows whether the few keys you chose are down (`GetAsyncKeyState`), the way OBS does. It asks about no other key, stores nothing, and uses no keyboard hook.
 - **Looks for updates.** It reads one small file with the newest version number from GitHub and sends nothing about you. You decide when to update, and it refuses while a game is open.
 - **Reads match news the game itself offers,** on your own PC only:
-  - Rocket League: Psyonix's [Stats API](https://www.rocketleague.com/en/developer/stats-api). "Turn on" changes one line in a settings file, after making a backup.
-  - Counter-Strike 2: Valve's [Game State Integration](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration). "Turn on" adds one small settings file.
-  - Dota 2: the same system from Valve. "Turn on" adds one small settings file, and you add one launch option in Steam yourself.
+  - Rocket League: Psyonix's [Stats API](https://www.rocketleague.com/en/developer/stats-api). "Turn on" changes one line in the settings file of that API, after making a backup, and "Turn off" puts it back.
+  - Counter-Strike 2: Valve's [Game State Integration](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive_Game_State_Integration). "Turn on" adds one small settings file, and "Turn off" removes it.
+  - Dota 2: the same system from Valve. "Turn on" adds one small settings file, "Turn off" removes it, and you add one launch option in Steam yourself.
   - League of Legends: Riot's Live Client Data. Nothing is changed. The kind of game, and whether everybody else is a bot, are read only to leave practice games out. Your own champion's name is shown with your own match, after it was recorded. Nothing about other players' champions is shown.
 
 ## What it does not do
@@ -31,6 +31,8 @@ In the games below, Clipwynd leaves something out because of what the game compa
 | --- | --- | --- |
 | THE FINALS, ARC Raiders, Marvel Rivals, Escape from Tarkov, Call of Duty, Apex Legends | off | off |
 | Battlefield 6, Destiny 2, Helldivers 2, Grand Theft Auto V, Warframe, Overwatch, World of Warcraft, Diablo IV | off | on |
+
+A game you add yourself with **Add a game** gets the same care when it is one of these.
 
 A game that is not in this table was not approved by anybody. It means we found nothing that speaks against Clipwynd there, or found nothing at all.
 

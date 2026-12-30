@@ -1,6 +1,6 @@
 # What Clipwynd is made of
 
-Clipwynd includes work by other people. This page lists it, with the licence of each part and where its source code is. Checked on 29 December 2026 against the files in the app folder. This is a careful summary, not legal advice.
+Clipwynd includes work by other people. This page lists it, with the licence of each part and where its source code is. Checked on 30 December 2026 against the files in the app folder. This is a careful summary, not legal advice.
 
 **Not affiliated.** Clipwynd is an independent project. It is not made, approved or sponsored by any game company, by the OBS Project, by the FFmpeg project or by Microsoft. Game names are only used to say which game a recording is from. All names belong to their owners.
 
@@ -27,7 +27,7 @@ Clipwynd includes work by other people. This page lists it, with the licence of 
 
 ## Smaller libraries that came with OBS
 
-Exact versions and source addresses are in the [obs-deps 2026-10-23 build scripts](https://github.com/obsproject/obs-deps/tree/2026-10-23).
+The licence texts are in `licenses\libraries\obs`. Exact versions and source addresses are in the [obs-deps 2026-10-23 build scripts](https://github.com/obsproject/obs-deps/tree/2026-10-23).
 
 | Library | Version | Licence | Where it is |
 | --- | --- | --- | --- |
@@ -38,6 +38,8 @@ Exact versions and source addresses are in the [obs-deps 2026-10-23 build script
 | librist | 0.2.7 | BSD 2-clause | `librist.dll` |
 | libdatachannel (with libjuice, usrsctp, libsrtp, plog) | 0.24.2 | MPL-2.0 (libjuice MPL-2.0, usrsctp and libsrtp BSD, plog MIT) | `datachannel.dll` |
 | Mbed TLS | 3.6.4 | Apache-2.0 or GPL-2.0-or-later | inside `datachannel.dll` and others |
+| libpng | 1.6.47 | libpng licence | built for the libraries above |
+| librtmp, libcaption, libnsgif, BLAKE2, w32-pthreads, media-playback (parts of OBS Studio) | with OBS 33.0.3 | LGPL-2.1-or-later, MIT, MIT, CC0 or Apache-2.0, LGPL-2.1, ISC | inside the OBS files |
 | Opus, Ogg, Vorbis, Theora | 1.5.2, 1.3.5, 1.3.7, 1.1.1 | BSD 3-clause | inside `avcodec` |
 | libvpx | 1.14.1 | BSD 3-clause | inside `avcodec` |
 | libaom, SVT-AV1 | 3.13.1, 2.3.0 | BSD, with the AOMedia patent licence | inside `avcodec` |
@@ -45,7 +47,7 @@ Exact versions and source addresses are in the [obs-deps 2026-10-23 build script
 | Jansson | 2.14.1 | MIT | inside `obs.dll` |
 | Intel VPL, AMD AMF, NVIDIA codec headers | 2.14.0, 1.5.0, see scripts | MIT | the graphics card encoders. The drivers themselves are not included |
 
-`ffmpeg.exe` has more libraries built in, among them x264, x265, libass, GnuTLS, LAME, Opus, libvpx, libaom, SRT and libssh. The full list is on the page linked above.
+`ffmpeg.exe` has more libraries built in, among them x264, x265, libass, GnuTLS, LAME, Opus, libvpx, libaom, SRT and libssh. The full list is on the page linked above, and the licence texts are in `licenses\libraries\ffmpeg` and `licenses\libraries\obs`.
 
 ## Not from others
 
